@@ -1,6 +1,8 @@
 import psycopg2
 from connection import connect
 
+import utils.transport
+import utils.session
 # required_vars = {
 #     "host": "localhost",
 #     "dbname": "elt_db",

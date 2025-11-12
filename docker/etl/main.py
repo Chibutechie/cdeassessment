@@ -2,6 +2,8 @@ from extract import extract
 from transform import transform
 from load import load
 
+import utils.transport
+import utils.session
 def main():
     print("Starting ETL pipeline...")
     df = extract()
